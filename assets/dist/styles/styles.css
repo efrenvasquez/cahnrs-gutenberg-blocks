@@ -1,0 +1,959 @@
+/*==============================
+
+Events Calendar 
+
+============================== */
+
+.tribe-events-calendar-list__event-details.tribe-common-g-col * {
+    font-family: Montserrat,sans-serif !important;
+}
+
+.tribe-common .tribe-common-anchor-thin:active, 
+.tribe-common .tribe-common-anchor-thin:focus, 
+.tribe-common .tribe-common-anchor-thin:hover {
+    border-bottom: transparent;
+}
+
+.tribe-events-widget-events-list__event-date-tag.tribe-common-g-col {
+    background: #A60F2D;
+    color: white;
+    max-height: 55px;
+    margin-right: 15px;
+    font-weight: bold;
+    padding: 5px;
+}
+
+.tribe-events-widget-events-list__header h2.tribe-events-widget-events-list__header-title {
+    padding: .25rem 0 .75em;
+}
+
+h2.tribe-events-widget-events-list__header-title.tribe-common-h6.tribe-common-h--alt:after {
+    content: "";
+    width: 1.5em;
+    height: 0.25em;
+    background-color: #a60f2d;
+    display: block;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+}
+
+time.tribe-events-widget-events-list__event-date-tag-datetime span {
+    color: white !important;
+}
+
+
+/* .tribe-events-single.tribe-blocks-editor h2.tribe-events-schedule__datetime,
+.tribe-events-single.tribe-blocks-editor .tribe-block.tribe-block__event-price,
+.tribe-events-single.tribe-blocks-editor .tribe-block.tribe-block__event-website,
+.tribe-events-single.tribe-blocks-editor .tribe-block.tribe-block__events-link,
+.tribe-events-single.tribe-blocks-editor .tribe-block, 
+.tribe-events-single-section.tribe-events-event-meta.primary.tribe-clearfix,
+span.tribe-country-name {
+    display: none !important;
+} */
+
+span.tribe-address {
+    display: block;
+}
+
+button.tribe-common-c-btn.tribe-events-c-search__button {
+    background: #a60f2d;
+    border: none;
+	  color: white;
+	font-weight: bold;
+	border-radius: 3px;
+}
+
+button.tribe-common-c-btn.tribe-events-c-search__button:hover {
+    box-shadow: 0 5px 14px rgb(0 0 0 / 40%);
+    background-color: #ca1237;
+}
+
+
+.tribe-common--breakpoint-medium.tribe-events .tribe-common-c-btn.tribe-events-c-search__button {
+    flex: none;
+    margin-top: 0;
+    padding: 21px 20px;
+    margin-left: 10px;
+}
+
+button.tribe-common-c-btn-icon.tribe-common-c-btn-icon--caret-right.tribe-events-c-top-bar__nav-link.tribe-events-c-top-bar__nav-link--next {
+    background: transparent;
+    border: none;
+}
+
+button.tribe-common-h3.tribe-common-h--alt.tribe-events-c-top-bar__datepicker-button {
+    color: #a60f2d;
+    overflow-wrap: anywhere;
+    border: none;
+    background: transparent;
+    text-decoration: underline 0.1em #ca1237;
+}
+
+.tribe-common--breakpoint-medium.tribe-events .tribe-events-l-container,
+.tribe-common-l-container.tribe-events-l-container {
+    padding-top: 1rem !important;
+}
+
+.wsu-wrapper-main time.tribe-events-calendar-list__event-date-tag-datetime {
+    background: #a60f2d;
+    margin-right: 15px;
+    padding: 5px;
+}
+
+.wsu-wrapper-main time.tribe-events-calendar-list__event-date-tag-datetime span {
+    color: #fff;
+    font-weight: 700;
+    font-size: 1.25rem;
+}
+
+.tribe-events-calendar-list__event-date-tag.tribe-common-g-col {
+    padding-right: 5px !important;
+}
+
+.tribe-events .tribe-events-calendar-list__event-date-tag {
+    width: 20%;
+}
+
+button.tribe-events-c-events-bar__search-button,
+button.tribe-events-c-view-selector__button {
+    background: transparent;
+    border: none;
+    color: #a60f2d;
+}
+
+#wsu-content .tribe-common-l-container.tribe-events-l-container {
+    padding: 0;
+}
+
+button.tribe-events-c-nav__next.tribe-common-b2.tribe-common-b1--min-medium,
+button.tribe-events-c-subscribe-dropdown__button-text{
+    background: transparent;
+    border: none;
+}
+
+button.tribe-events-c-subscribe-dropdown__button-text {
+	color: white;
+	font-weight: bold;	
+	padding-left: 1rem;
+}
+
+#wsu-content .tribe-common-c-btn-border.tribe-events-c-subscribe-dropdown__button {
+		background: #a60f2d;
+    border: none;
+    color: white;
+    font-weight: bold;
+    border-radius: 3px;
+    padding: 10px 20px;
+    max-width: fit-content;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+svg.tribe-common-c-svgicon.tribe-common-c-svgicon--cal-export.tribe-events-c-subscribe-dropdown__export-icon {
+    fill: white;
+}
+
+
+.tribe-common-c-btn-border.tribe-events-c-subscribe-dropdown__button:hover {
+    box-shadow: 0 5px 14px rgb(0 0 0 / 40%);
+    background-color: #ca1237;
+	cursor: pointer;
+}
+
+
+.tribe-common-c-btn-border.tribe-events-c-subscribe-dropdown__button {
+    padding-left: 0;
+}
+
+.tribe-common-g-row.tribe-events-widget-events-list__event-row {
+    display: flex !important;
+    align-content: center !important;
+    margin-bottom: 1.5rem !important;
+}
+
+h2.tribe-events-schedule__datetime span {
+    color: black !important;
+    font-weight: bold;
+}
+
+input#tribe-events-events-bar-keyword {
+    padding-left: 10px;
+}
+
+div#tribe-events-view-selector-content {
+    display: none;
+}
+
+
+.cahnrs-single-event-details .tribe-events-c-subscribe-dropdown {
+    margin: 0 !important;
+}
+
+.tribe-events-meta-group.tribe-events-meta-group-details dt,
+.tribe-events-meta-group.tribe-events-meta-group-organizer dt {
+    font-weight: bold;
+}
+
+.cahnrs-single-event-details > div {
+    background-color: #f2f2f2;
+    position: relative;
+    border-top: 3px solid #a60f2d;
+    padding-bottom: 1rem;
+}
+
+.tribe-related-event-info {
+    padding: 0 1rem 2rem !important;
+}
+
+.tribe-related-events-thumbnail img {
+    width: 200px !important;
+    height: 200px !important;
+    object-fit: cover;
+}
+
+ul.tribe-related-events.tribe-clearfix {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+h3.tribe-related-events-title {
+    line-height: 1.4 !important;
+}
+
+.tribe-common button[disabled] {
+    background: transparent;
+    border: none;
+}
+
+.cahnrs-single-event-details .tribe-events-meta-group.tribe-events-meta-group-details,
+.cahnrs-single-event-details .tribe-events-meta-group.tribe-events-meta-group-organizer,
+.cahnrs-single-event-details .tribe-block__venue__meta
+ {
+    margin: 25px;
+}
+
+.cahnrs-single-event-details .tribe-block__venue__meta {
+    width: auto;
+}
+
+.cahnrs-single-event-details .tribe-block.tribe-block__events-link {
+    margin: 0 25px;
+}
+
+.single-tribe_events .tribe-blocks-editor .tribe-events-schedule {
+    margin: 0;
+}
+
+.cahnrs-single-event-details h2 {
+    font-size: 1.5rem;
+}
+
+.cahnrs-single-event-details .tribe-block__venue__meta h3 {
+    font-size: 1.2rem;
+}
+
+.tribe-common--breakpoint-medium.tribe-events .tribe-events-calendar-list__event-date-tag {
+    min-width: 130px;
+}
+
+.tribe-events-widget-events-list__event-datetime-wrapper.tribe-common-b2.tribe-common-b3--min-medium {
+    font-size: 1rem;
+}
+
+h5.wsu-title.tribe-events-widget-events-list__event-title {
+    font-size: 1.125rem;
+}
+
+@media (min-width: 560px){
+	.tribe-common-g-row.tribe-events-widget-events-list__event-row {
+        display: flex !important;
+        align-items: center !important;
+        margin-bottom: 1.5rem !important;
+	}
+}
+
+@media screen and (max-width: 768px){
+    main h1 {
+        font-size: calc(2.5rem * .75);
+    }
+    .wsu-wrapper-global .wsu-wrapper-content {
+        padding-top: 2.125rem;
+    }
+    
+    main article.wsu-card.wsu-card {
+        margin-bottom: 0;
+        margin-top: 0;
+    }
+
+    main article.wsu-card.wsu-card {
+        margin-bottom: 0;
+        margin-top: 2.25rem;
+    }
+
+    div#tribe-events-search-container,
+    div#tribe-events-view-selector-content{
+    background: #EBEBEB;
+    }
+
+    .tribe-common-g-row.tribe-events-calendar-list__event-row {
+        display: block;
+    }
+
+    .tribe-events .tribe-events-calendar-list__event-date-tag,
+    .tribe-common--breakpoint-medium.tribe-events .tribe-events-calendar-list__event-details {
+        width: 100% !important;
+    }
+
+    .tribe-events-calendar-list__event-date-tag.tribe-common-g-col {
+        margin-bottom: 15px;
+    }
+
+    #wsu-content .tribe-events-calendar-list__event-featured-image-wrapper.tribe-common-g-col, 
+    #wsu-content .tribe-events .tribe-events-calendar-list__event-wrapper {
+        width: 100%;
+    }
+}
+
+@media screen and (min-width: 768px){
+    ::not(.cahnrs-single-event-details) .tribe-events-meta-group {
+        width: 25% !important;
+    }
+
+    h3.tribe-events-widget-events-list__event-title {
+        font-size: calc(1.5rem * .75);
+    }
+
+    .cahrns-single-event-container {
+        display: flex;
+    }
+
+    .cahrns-single-event-container div#tribe-events-content {
+        flex: 1 66%;
+    }
+
+    .cahrns-single-event-container .cahnrs-single-event-details {
+        flex: 1 33%;
+        margin-right: 2rem;
+    }
+
+    .cahrns-single-event-container div#tribe-events-content {
+        margin-right: 50px;
+    }
+    
+}
+
+
+/*===========================================
+
+Block Styling
+
+==============================================*/
+
+/*==============================
+
+Events Calendar 
+
+============================== */
+
+.tribe-events-calendar-list__event-details.tribe-common-g-col * {
+    font-family: Montserrat,sans-serif !important;
+}
+
+.tribe-common .tribe-common-anchor-thin:active, 
+.tribe-common .tribe-common-anchor-thin:focus, 
+.tribe-common .tribe-common-anchor-thin:hover {
+    border-bottom: transparent;
+}
+
+.tribe-events-widget-events-list__event-date-tag.tribe-common-g-col {
+    background: #A60F2D;
+    color: white;
+    max-height: 55px;
+    margin-right: 15px;
+    font-weight: bold;
+    padding: 5px;
+}
+
+.tribe-events-widget-events-list__header h2.tribe-events-widget-events-list__header-title {
+    padding: .25rem 0 .75em;
+}
+
+h2.tribe-events-widget-events-list__header-title.tribe-common-h6.tribe-common-h--alt:after {
+    content: "";
+    width: 1.5em;
+    height: 0.25em;
+    background-color: #a60f2d;
+    display: block;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+}
+
+time.tribe-events-widget-events-list__event-date-tag-datetime span {
+    color: white !important;
+}
+
+
+/* .tribe-events-single.tribe-blocks-editor h2.tribe-events-schedule__datetime,
+.tribe-events-single.tribe-blocks-editor .tribe-block.tribe-block__event-price,
+.tribe-events-single.tribe-blocks-editor .tribe-block.tribe-block__event-website,
+.tribe-events-single.tribe-blocks-editor .tribe-block.tribe-block__events-link,
+.tribe-events-single.tribe-blocks-editor .tribe-block, 
+.tribe-events-single-section.tribe-events-event-meta.primary.tribe-clearfix,
+span.tribe-country-name {
+    display: none !important;
+} */
+
+span.tribe-address {
+    display: block;
+}
+
+button.tribe-common-c-btn.tribe-events-c-search__button {
+    background: #a60f2d;
+    border: none;
+	  color: white;
+	font-weight: bold;
+	border-radius: 3px;
+}
+
+button.tribe-common-c-btn.tribe-events-c-search__button:hover {
+    box-shadow: 0 5px 14px rgb(0 0 0 / 40%);
+    background-color: #ca1237;
+}
+
+
+.tribe-common--breakpoint-medium.tribe-events .tribe-common-c-btn.tribe-events-c-search__button {
+    flex: none;
+    margin-top: 0;
+    padding: 21px 20px;
+    margin-left: 10px;
+}
+
+button.tribe-common-c-btn-icon.tribe-common-c-btn-icon--caret-right.tribe-events-c-top-bar__nav-link.tribe-events-c-top-bar__nav-link--next {
+    background: transparent;
+    border: none;
+}
+
+button.tribe-common-h3.tribe-common-h--alt.tribe-events-c-top-bar__datepicker-button {
+    color: #a60f2d;
+    overflow-wrap: anywhere;
+    border: none;
+    background: transparent;
+    text-decoration: underline 0.1em #ca1237;
+}
+
+.tribe-common--breakpoint-medium.tribe-events .tribe-events-l-container,
+.tribe-common-l-container.tribe-events-l-container {
+    padding-top: 1rem !important;
+}
+
+.wsu-wrapper-main time.tribe-events-calendar-list__event-date-tag-datetime {
+    background: #a60f2d;
+    margin-right: 15px;
+    padding: 5px;
+}
+
+.wsu-wrapper-main time.tribe-events-calendar-list__event-date-tag-datetime span {
+    color: #fff;
+    font-weight: 700;
+    font-size: 1.25rem;
+}
+
+.tribe-events-calendar-list__event-date-tag.tribe-common-g-col {
+    padding-right: 5px !important;
+}
+
+.tribe-events .tribe-events-calendar-list__event-date-tag {
+    width: 20%;
+}
+
+button.tribe-events-c-events-bar__search-button,
+button.tribe-events-c-view-selector__button {
+    background: transparent;
+    border: none;
+    color: #a60f2d;
+}
+
+#wsu-content .tribe-common-l-container.tribe-events-l-container {
+    padding: 0;
+}
+
+button.tribe-events-c-nav__next.tribe-common-b2.tribe-common-b1--min-medium,
+button.tribe-events-c-subscribe-dropdown__button-text{
+    background: transparent;
+    border: none;
+}
+
+button.tribe-events-c-subscribe-dropdown__button-text {
+	color: white;
+	font-weight: bold;	
+	padding-left: 1rem;
+}
+
+#wsu-content .tribe-common-c-btn-border.tribe-events-c-subscribe-dropdown__button {
+		background: #a60f2d;
+    border: none;
+    color: white;
+    font-weight: bold;
+    border-radius: 3px;
+    padding: 10px 20px;
+    max-width: fit-content;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+svg.tribe-common-c-svgicon.tribe-common-c-svgicon--cal-export.tribe-events-c-subscribe-dropdown__export-icon {
+    fill: white;
+}
+
+
+.tribe-common-c-btn-border.tribe-events-c-subscribe-dropdown__button:hover {
+    box-shadow: 0 5px 14px rgb(0 0 0 / 40%);
+    background-color: #ca1237;
+	cursor: pointer;
+}
+
+
+.tribe-common-c-btn-border.tribe-events-c-subscribe-dropdown__button {
+    padding-left: 0;
+}
+
+.tribe-common-g-row.tribe-events-widget-events-list__event-row {
+    display: flex !important;
+    align-content: center !important;
+    margin-bottom: 1.5rem !important;
+}
+
+h2.tribe-events-schedule__datetime span {
+    color: black !important;
+    font-weight: bold;
+}
+
+input#tribe-events-events-bar-keyword {
+    padding-left: 10px;
+}
+
+div#tribe-events-view-selector-content {
+    display: none;
+}
+
+
+.cahnrs-single-event-details .tribe-events-c-subscribe-dropdown {
+    margin: 0 !important;
+}
+
+.tribe-events-meta-group.tribe-events-meta-group-details dt,
+.tribe-events-meta-group.tribe-events-meta-group-organizer dt {
+    font-weight: bold;
+}
+
+.cahnrs-single-event-details > div {
+    background-color: #f2f2f2;
+    position: relative;
+    border-top: 3px solid #a60f2d;
+    padding-bottom: 1rem;
+}
+
+.tribe-related-event-info {
+    padding: 0 1rem 2rem !important;
+}
+
+.tribe-related-events-thumbnail img {
+    width: 200px !important;
+    height: 200px !important;
+    object-fit: cover;
+}
+
+ul.tribe-related-events.tribe-clearfix {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+h3.tribe-related-events-title {
+    line-height: 1.4 !important;
+}
+
+.tribe-common button[disabled] {
+    background: transparent;
+    border: none;
+}
+
+.cahnrs-single-event-details .tribe-events-meta-group.tribe-events-meta-group-details,
+.cahnrs-single-event-details .tribe-events-meta-group.tribe-events-meta-group-organizer,
+.cahnrs-single-event-details .tribe-block__venue__meta
+ {
+    margin: 25px;
+}
+
+.cahnrs-single-event-details .tribe-block__venue__meta {
+    width: auto;
+}
+
+.cahnrs-single-event-details .tribe-block.tribe-block__events-link {
+    margin: 0 25px;
+}
+
+.single-tribe_events .tribe-blocks-editor .tribe-events-schedule {
+    margin: 0;
+}
+
+.cahnrs-single-event-details h2 {
+    font-size: 1.5rem;
+}
+
+.cahnrs-single-event-details .tribe-block__venue__meta h3 {
+    font-size: 1.2rem;
+}
+
+.tribe-common--breakpoint-medium.tribe-events .tribe-events-calendar-list__event-date-tag {
+    min-width: 130px;
+}
+
+.tribe-events-widget-events-list__event-datetime-wrapper.tribe-common-b2.tribe-common-b3--min-medium {
+    font-size: 1rem;
+}
+
+h5.wsu-title.tribe-events-widget-events-list__event-title {
+    font-size: 1.125rem;
+}
+
+@media (min-width: 560px){
+	.tribe-common-g-row.tribe-events-widget-events-list__event-row {
+        display: flex !important;
+        align-items: center !important;
+        margin-bottom: 1.5rem !important;
+	}
+}
+
+@media screen and (max-width: 768px){
+    main h1 {
+        font-size: calc(2.5rem * .75);
+    }
+    .wsu-wrapper-global .wsu-wrapper-content {
+        padding-top: 2.125rem;
+    }
+    
+    main article.wsu-card.wsu-card {
+        margin-bottom: 0;
+        margin-top: 0;
+    }
+
+    main article.wsu-card.wsu-card {
+        margin-bottom: 0;
+        margin-top: 2.25rem;
+    }
+
+    div#tribe-events-search-container,
+    div#tribe-events-view-selector-content{
+    background: #EBEBEB;
+    }
+
+    .tribe-common-g-row.tribe-events-calendar-list__event-row {
+        display: block;
+    }
+
+    .tribe-events .tribe-events-calendar-list__event-date-tag,
+    .tribe-common--breakpoint-medium.tribe-events .tribe-events-calendar-list__event-details {
+        width: 100% !important;
+    }
+
+    .tribe-events-calendar-list__event-date-tag.tribe-common-g-col {
+        margin-bottom: 15px;
+    }
+
+    #wsu-content .tribe-events-calendar-list__event-featured-image-wrapper.tribe-common-g-col, 
+    #wsu-content .tribe-events .tribe-events-calendar-list__event-wrapper {
+        width: 100%;
+    }
+}
+
+@media screen and (min-width: 768px){
+    ::not(.cahnrs-single-event-details) .tribe-events-meta-group {
+        width: 25% !important;
+    }
+
+    h3.tribe-events-widget-events-list__event-title {
+        font-size: calc(1.5rem * .75);
+    }
+
+    .cahrns-single-event-container {
+        display: flex;
+    }
+
+    .cahrns-single-event-container div#tribe-events-content {
+        flex: 1 66%;
+    }
+
+    .cahrns-single-event-container .cahnrs-single-event-details {
+        flex: 1 33%;
+        margin-right: 2rem;
+    }
+
+    .cahrns-single-event-container div#tribe-events-content {
+        margin-right: 50px;
+    }
+    
+}
+
+
+/*===========================================
+
+Block Styling
+
+==============================================*/
+
+/*==========================================
+
+Heading Styling 
+
+============================================*/
+/*Outlined Title*/
+@font-face {
+    font-family: 'wsu-outline';
+    src: url('https://cdn.web.wsu.edu/css/Montserrat-Bold-static.ttf') format("opentype")
+}
+
+ .wsu-heading--style-outline-overlap--gray {
+    color: transparent;
+    -webkit-text-stroke-width: 1px;
+    -webkit-text-stroke-color: #4d4d4d;
+	text-transform: uppercase;
+}
+
+.wsu-heading--style-outline-overlap--gray strong {
+    color: #4d4d4d;
+    -webkit-text-stroke-width: 0;
+    -webkit-text-stroke-color: transparent;
+}
+
+.wsu-heading--style-outline-overlap--crimson {
+    color: transparent;
+    -webkit-text-stroke-width: 1px;
+    -webkit-text-stroke-color: #A60F2D;
+	text-transform: uppercase;
+}
+.wsu-heading--style-outline-overlap--crimson strong {
+    color: #A60F2D;
+    -webkit-text-stroke-width: 0;
+    -webkit-text-stroke-color: transparent;
+}
+
+.wsu-heading--style-outline--crimson {
+	font-family: "wsu-outline";
+	color: transparent;
+    -webkit-text-stroke-width: 1px;
+    -webkit-text-stroke-color: #A60F2D;
+	text-transform: uppercase;
+}
+.wsu-heading--style-outline--crimson strong {
+    color: #A60F2D;
+    -webkit-text-stroke-width: 0;
+    -webkit-text-stroke-color: transparent;
+}
+
+.wsu-heading--style-outline--gray {
+	font-family: "wsu-outline";
+	color: transparent;
+    -webkit-text-stroke-width: 1px;
+    -webkit-text-stroke-color: #4d4d4d;
+	text-transform: uppercase;
+}
+
+.wsu-heading--style-outline--gray strong {
+    color: #4d4d4d;
+    -webkit-text-stroke-width: 0;
+    -webkit-text-stroke-color: transparent;
+}
+
+/*==========================================
+
+Author Block Styling 
+
+============================================*/
+.cahnrs-author-information-block span,
+.cahnrs-author-information-block p.cahnrs-author-information-block span {
+    margin: 0 0 1rem;
+    font-size: 13px;
+    display: block;
+}
+
+.cahnrs-author-information-block__author-contact {
+    display: flex;
+}
+
+.cahnrs-author-information-block__author-contact > span:first-of-type {
+    margin-right: 10px;
+}
+
+span.cahnrs-author-email,
+span.cahnrs-author-telephone {
+    display: flex;
+    align-items: center;
+}
+
+span.cahnrs-author-email:before {
+    content: "\f11a";
+    font-family: wsu-icons;
+    margin-right: 0.5rem;
+    font-size: 1.3rem;
+}
+
+span.cahnrs-author-telephone:before {
+    content: "\f133";
+    font-family: wsu-icons;
+    margin-right: 0.5rem;
+    font-size: 1.3rem;
+}
+
+.wsu-article__content .cahnrs-author-information-block {
+    margin-bottom: 1rem;
+    border-top: 3px solid #a60f2d;
+    background-color: #f2f2f2;
+    padding: 2rem;
+}
+
+.cahnrs-author-information-block .author-image {
+    float: left;
+    margin: 0 1rem 1rem 0;
+}
+
+.wsu-article__content .author-image {
+    max-width: 150px;
+}
+
+
+/*==========================================
+
+WSU Dropdown Menu Block Styling 
+
+============================================*/
+nav.wsu-navigation-vertical.wsu-vertical-menu.wsu-color-scheme--dark {
+    background: #262626;
+}
+
+nav.wsu-navigation-vertical.wsu-vertical-menu {
+    display: block;
+}
+
+
+.cahnrs-auto-toc__title {
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:.5rem;
+}
+
+.cahnrs-back-to-top{
+    position: fixed;
+    right: 16px;
+    bottom: 16px;
+    z-index: 9999;
+  }
+  
+  .cahnrs-back-to-top__btn{
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 14px;
+    border: 0;
+    cursor: pointer;
+    background: #a60f2d;
+    color: #fff;
+    font: inherit;
+    line-height: 1;
+    box-shadow: 0 4px 10px rgba(0,0,0,.15);
+    background: #a60f2d;
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: 700;
+      border: none;
+      cursor: pointer;
+  }
+  
+  .cahnrs-back-to-top__btn:hover{    
+      box-shadow: 0 5px 14px rgba(0, 0, 0, .4);
+      background-color: #ca1237;
+  }
+  .cahnrs-back-to-top__btn:focus{ 
+    outline: 2px solid #005fcc; 
+    outline-offset: 2px; 
+}
+  
+  .cahnrs-toc-toggle{ 
+    display:none; 
+    appearance:none; 
+    border:none; 
+    background:transparent; 
+    border-radius:5px; 
+    padding:.25rem .6rem; 
+    font:inherit; 
+    line-height:1; 
+    cursor:pointer; 
+}
+  
+.cahnrs-toc-toggle__icon{ 
+    display:inline-block; 
+    transition: transform .18s ease; 
+}
+
+.cahnrs-auto-toc__list {
+	padding-left: 0;
+}
+
+.cahnrs-auto-toc__list a {
+    font-size: 1rem;
+	  color: #262626;
+		text-decoration: none;
+}
+
+
+.cahnrs-auto-toc__list > li > a {
+    font-weight: bold;
+}
+
+.cahnrs-auto-toc__list * {
+    list-style: none;
+}
+
+.cahnrs-auto-toc__list ul {
+    margin: 0;
+    padding-left: 1em;
+}
+
+.cahnrs-auto-toc__list li {
+    margin: 0 !important;
+}
+
+.cahnrs-auto-toc__list a {
+    border-left: 5px solid transparent;
+    display: inline-block;
+    width: 100%;
+    padding-left: 5px;
+}
+
+.cahnrs-auto-toc__list a:hover {
+    border-left: 5px solid #262626;
+}
+
+@media (max-width: 768px){
+.cahnrs-toc-toggle{ 
+    display:inline-flex; 
+    align-items:center; 
+    gap:.4rem; 
+}
+.cahnrs-auto-toc__list{ 
+    overflow:hidden; 
+    transition:max-height .2s ease, padding .2s ease; 
+}
+.cahnrs-auto-toc__list.is-collapsed{ 
+    max-height:0 !important; 
+    padding-top:0; 
+    padding-bottom:0; 
+}
+}
